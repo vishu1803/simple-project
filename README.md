@@ -22,7 +22,6 @@ Open http://localhost:5173
 - [Frontend Documentation](frontend-vite/README.md)
 - [Backend Documentation](backend/README.md)
 - [Change Log](CHANGES.md)
-
 ## Features
 
 - 9 Node Types (Input, Output, LLM, Text, Filter, Transform, Conditional, API, Merge)
