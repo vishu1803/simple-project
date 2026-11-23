@@ -28,7 +28,6 @@ Open http://localhost:5173
 - DAG validation
 - Undo/Redo support
 - Light theme UI
-
 ## Tech Stack
 
 | Layer | Technology |
