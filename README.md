@@ -28,7 +28,6 @@ Open http://localhost:5173
 - Undo/Redo support
 - Light theme UI
 ## Tech Stack
-
 | Layer | Technology |
 |-------|------------|
 | Frontend | React 18, Vite, React Flow |
