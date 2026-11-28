@@ -32,4 +32,4 @@ Open http://localhost:5173
 |-------|------------|
 | Frontend | React 18, Vite, React Flow |
 | State | Zustand |
-| Backend | FastAPI, Python |
+| Backend | FastAPI, Python
