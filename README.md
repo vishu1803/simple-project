@@ -12,7 +12,7 @@ npm run dev
 ### Backend
 ```bash
 cd backend
-pip install -r requirements.txt
+pip install -r requirements
 uvicorn main:app --reload
 ```
 Open http://localhost:5173
