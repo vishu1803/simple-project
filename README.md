@@ -23,7 +23,7 @@ Open http://localhost:5173
 ## Features
 - 9 Node Types (Input, Output, LLM, Text, Filter, Transform, Conditional, API, Merge)
 - Text node with `{{variable}}` pattern detection
-- Visual connection builder
+- Visual connection builde
 - DAG validation
 - Undo/Redo support
 
