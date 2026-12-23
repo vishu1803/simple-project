@@ -26,7 +26,6 @@ Open http://localhost:5173
 - Visual connection builde
 - DAG validation
 - Undo/Redo support
-
 ## Tech Stack
 | Layer | Technology |
 |-------|------------|
