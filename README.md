@@ -25,7 +25,7 @@ Open http://localhost:5173
 - Text node with `{{variable}}` pattern detection
 - Visual connection builde
 - DAG validation
-- Undo/Redo support
+- Undo/Redo 
 ## Tech Stack
 | Layer | Technology |
 |-------|------------|
