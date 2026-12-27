@@ -6,7 +6,7 @@ Build pipelines by connecting nodes visually. The backend validates the pipeline
 ### Frontend
 ```bash
 cd frontend-vite
-npm insta
+npm install
 npm run dev
 ```
 ### Backend
