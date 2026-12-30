@@ -11,7 +11,7 @@ npm run dev
 ```
 ### Backend
 ```bash
-cd backend
+
 pip install -r requirements
 uvicorn main:app --reload
 ```
